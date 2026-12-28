@@ -1,5 +1,5 @@
 {
-  "settled_at_utc": "2026-12-27T01:10:29.181130+00:00",
+  "settled_at_utc": "2026-12-28T01:56:22.109486+00:00",
   "strategy": "tennis_totals_premium",
   "source_results_url": "https://raw.githubusercontent.com/jakobm121/Ai/main/data/tennis_totals_results.json",
   "known_total": 99,
